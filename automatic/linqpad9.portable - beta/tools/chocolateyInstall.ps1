@@ -10,7 +10,7 @@ $packageArgs = @{
   packageName   = $packageName
   unzipLocation = $toolsDir
   url           = $url
-  checksum      = '6ed7b843475be098fdf91e3d3d305b03838f1e6493b7acccf3e61ee2755c82d6'
+  checksum      = '141c9a5bfb3fefa02c896565baafd0bf7fd19e4f076fd984e96f3c54d5e19717'
   checksumType  = 'sha256'
 }
 
