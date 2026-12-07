@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/ImageMagick/ImageMagick6/releases/download/6.9.13-61/ImageMagick-6.9.13-61-Q16-x86-dll.exe
-   x64: https://github.com/ImageMagick/ImageMagick6/releases/download/6.9.13-61/ImageMagick-6.9.13-61-Q16-x64-dll.exe
+   x32: https://github.com/ImageMagick/ImageMagick6/releases/download/6.9.13-62/ImageMagick-6.9.13-62-Q16-x86-dll.exe
+   x64: https://github.com/ImageMagick/ImageMagick6/releases/download/6.9.13-62/ImageMagick-6.9.13-62-Q16-x64-dll.exe
 
    to download the installer.
 
@@ -16,5 +16,5 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 8A6067DF7A03E2C97E5324F23F77D88CC4EF50B13CB6F39B189BF599E0D659DF
-   checksum64: 27D5EF4B1C7AC3638FE6CAB9EA1907A517629AF16ADD6ABB6999D82779E09D29
+   checksum32: 807C82119CBBA61FC185A8BBD0A4E68EEB7198C6A5D67803440005BCF39A19CF
+   checksum64: 845BD68FAFA15414F6959C30BE36C4820839DAECAA052109AEDB5A6C3F67A25C
