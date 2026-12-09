@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64                 = 'https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi'
-$checksum64            = 'ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd'
+$url64                 = 'https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi'
+$checksum64            = 'ce62a2b8a9071c295eb7a8661854005caeca502a27d99fee377ebc5e775efa8b'
 $ChecksumType64        = 'sha256'
 
 $packageArgs = @{
